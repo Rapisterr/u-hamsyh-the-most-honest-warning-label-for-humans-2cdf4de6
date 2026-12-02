@@ -1,0 +1,1 @@
+Entrants build an agent that produces one warning label for the box of a human being: a single line of plain text, at most 25 words, funny and painfully accurate and recognisable to anyone. That label is the whole submission.
